@@ -10,7 +10,7 @@ lifecycleLivedataCoreKtx = "2.11.0"
 material = "1.14.0"
 activity = "1.13.0"
 constraintlayout = "2.2.2"
-ktlint = "14.2.0"
+ktlint = "15.0.0"
 dokka = "2.3.0"
 navigationFragmentKtx = "2.10.2"
 
